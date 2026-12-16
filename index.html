@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- HEADER -->
+    <div class="header">
+        <!-- TOP ROW -->
+        <div class="header-top">
+            <div class="searchbar">
+                <label for="search-input">
+                    <img src="assets/icons/magnify.svg" alt="Search" class="header-icon"/>
+                </label>
+                <input type="search" id="search-input" name="search" />
+            </div>
+
+            <div class="profile">
+                <button type="button" class="notif-btn">
+                    <img src="assets/icons/bell-ring-outline.svg" alt="" class="header-icon"/>
+                </button>
+                <img src="assets/images/beast.png" alt="Profile Picture" class="profile-icon-small"/>
+                <span class="user-name">Morgan Oakley</span>
+            </div>
+        </div>
+
+        <!-- BOTTOM ROW -->
+        <div class="header-bottom">
+            <div class="user-greeting">
+                <img src="assets/images/beast.png" alt="Profile Picture" class="profile-icon-large"/>
+
+                <div class="greeting-text">
+                    <p class="hi-there">Hi there,</p>
+                    <p class="morgan-oakley">Morgan Oakley (@morgan)</p>
+                </div>
+            </div>
+
+            <div class="create">
+                <button type="button" class="add-button">New</button>
+                <button type="button" class="add-button">Upload</button>
+                <button type="button" class="add-button">Share</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- DASHBOARD -->
+    <div class="sidebar">
+        <div class="dashboard-top">
+            <img src="assets/icons/view-dashboard.svg" alt="" class="dashboard-icon"/>
+            <span>Dashboard</span>            
+        </div>
+
+        <ul class="dashboard">
+            <li>
+                <a href="#">
+                    <img src="assets/icons/home.svg" alt="" class="nav-icon"/>
+                    <span>Home</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/card-account-details-outline.svg" alt="" class="nav-icon"/>
+                    <span>Profile</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/message-reply.svg" alt="" class="nav-icon"/>
+                    <span>Messages</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/clock-time-three.svg" alt="" class="nav-icon"/>
+                    <span>History</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/note-multiple.svg" alt="" class="nav-icon"/>
+                    <span>Tasks</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/account-group.svg" alt="" class="nav-icon"/>
+                    <span>Communities</span>                              
+                </a>
+            </li>
+        </ul>
+
+        <ul class="dashboard">
+            <li>
+                <a href="#">
+                    <img src="assets/icons/cog.svg" alt="" class="nav-icon"/>
+                    <span>Settings</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/help-box.svg" alt="" class="nav-icon"/>
+                    <span>Support</span>                              
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="assets/icons/shield-check.svg" alt="" class="nav-icon"/>
+                    <span>Privacy</span>                              
+                </a>
+            </li>
+        </ul>
+    </div>
+
+
+    <!-- MAIN BODY -->
+    <div class="main">
+        <div class="projects">
+            <h3 class="main-headers">Your Projects</h3>
+
+            <div class="project-grid">
+                <div class="project-card">
+                    <h4>Super Cool Project</h4>
+                    <p>Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin nibh erat, id facilisis felis accumsan nec.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>Less Cool Project</h4>
+                    <p>Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque sed dolor tincidunt, consectetur sapien et, facilisis dolor. Duis sem purus, dignissim ut sapien in, varius pellentesque lacus.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h4>Impossible App</h4>
+                    <p>In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a placerat velit sagittis id.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>Easy Peasy App</h4>
+                    <p>Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim urna eget accumsan aliquam. Curabitur dignissim nisi in tortor commodo, ac bibendum magna tincidunt.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h4>Ad Blocker</h4>
+                    <p>Quisque eget rutrum nisi. Nam augue justo, cursus vitae metus vel, pharetra hendrerit felis. Aliquam sed malesuada eros.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>Money Maker</h4>
+                    <p>Praesent convallis, libero quis congue elementum, nunc ante faucibus sapien, ac scelerisque tortor purus sit amet ex. Pellentesque mollis nec sem vel aliquam.</p>
+                    <div class="card-actions">
+                        <img src="assets/icons/star-plus-outline.svg" alt="Favorite"/>
+                        <img src="assets/icons/eye-plus-outline.svg" alt="Watch"/>
+                        <img src="assets/icons/source-fork.svg" alt="Fork"/>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="announcements">
+            <h3 class="main-headers">Announcements</h3>
+
+            <div class="announcement-grid">
+                <div class="announcement-card">
+                    <h5>Site Maintenance</h5>
+                    <p>Vestibulum condimentum tellus lacus. in occumsan elit maxinus ac. Donec hendrerit sodales congue...</p>
+                </div>
+                <div class="announcement-card">
+                    <h5>Community Share Day</h5>
+                    <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero. Aliquam dictum accumsan porttitor</p>
+                </div>
+                <div class="announcement-card">
+                    <h5>Updated Privacy Policy</h5>
+                    <p>Phasellus efficitur nisi eget elit consectetur, eget condimentum arite auctor. Cras fringilla sagittis sem in mattis</p>
+                </div>
+            </div>    
+        </div>
+
+        <div class="trending">
+            <h3 class="main-headers">Trending</h3>
+
+            <div class="trending-grid">
+                <div class="trending-card">
+                    <img src="assets/images/chill.jpg" alt="Profile Picture" class="profile-icon-small"/>
+
+                    <div class="greeting-text">
+                        <p class="user">@tegan</p>
+                        <p class="bio">World Peace Builder</p>
+                    </div>
+                </div>      
+                <div class="trending-card">
+                    <img src="assets/images/abby.jpg" alt="Profile Picture" class="profile-icon-small"/>
+
+                    <div class="greeting-text">
+                        <p class="user">@morgan</p>
+                        <p class="bio">Super Cool Project</p>
+                    </div>
+                </div>     
+                <div class="trending-card">
+                    <img src="assets/images/whisper-of-heart.jpg" alt="Profile Picture" class="profile-icon-small"/>
+
+                    <div class="greeting-text">
+                        <p class="user">@kendall</p>
+                        <p class="bio">Life Changing App</p>
+                    </div>
+                </div>     
+                <div class="trending-card">
+                    <img src="assets/images/guinea-pig.jpg" alt="Profile Picture" class="profile-icon-small"/>
+
+                    <div class="greeting-text">
+                        <p class="user">@alex</p>
+                        <p class="bio">No Traffic Maker</p>
+                    </div>
+                </div>     
+            </div>
+        </div>
+    </div>
+</body>
+</html>
